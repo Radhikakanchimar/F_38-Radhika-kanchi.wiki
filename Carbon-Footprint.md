@@ -1,4 +1,5 @@
 # CARBON FOOTPRINT
+![image](https://user-images.githubusercontent.com/97151923/160740102-a427ad2e-2941-4542-b1bf-1e0eac054e05.png)
 ## CAUSES OF CARBON FOOTPRINT
 ### ● The huge amount of smoke emitted by the
 ### vehicles and the industrial emission causes
