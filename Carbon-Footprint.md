@@ -13,6 +13,9 @@
 
 # HOW TO REDUCE CARBON
 # FOOTPRINT
+![image](https://user-images.githubusercontent.com/97151923/160741019-adc0eeea-aff1-44b3-870d-d09aa2658b8b.png)
+![image](https://user-images.githubusercontent.com/97151923/160740972-24108305-24d1-4d1a-928c-ff437fb07327.png)
+
 ### ● Recycling and reuse.
 ### ● Reduce the use of plastic.
 ### ● Reduce electricity usage and avoid
