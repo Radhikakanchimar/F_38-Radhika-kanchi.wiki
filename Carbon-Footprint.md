@@ -10,3 +10,10 @@
 ### transportation leads to noise pollution.
 ### ● The chlorofluorocarbons released cause
 ### global warming.
+
+# HOW TO REDUCE CARBON
+# FOOTPRINT
+### ● Recycling and reuse.
+### ● Reduce the use of plastic.
+### ● Reduce electricity usage and avoid
+### using vehicles for unnecessary things.
